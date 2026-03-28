@@ -1,2 +1,6 @@
-# algorithmic_trading_engine
-“Multi‑component trading engine integrating Python, TimescaleDB, and ML models.”
+# Binance Futures Testnet Trading Bot
+## Setup
+1. Clone this repo
+2. Install dependencies:
+'''bash
+pip install -r requirements.txt
